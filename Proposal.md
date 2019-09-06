@@ -50,6 +50,7 @@ Following items are the lifestyle factors which we want to collect:
 # Plan of Work
 ![](https://github.com/HY-Jia/DECO7350-Lemon/blob/master/fig2.png)
 
+![](https://github.com/HY-Jia/DECO7350-Lemon/blob/master/fig3.png)
 
 
 # Team Glacier
