@@ -1,7 +1,11 @@
 # Introduction
 Sleep is a physiological phenomenon that is indispensable to human beings. In a person's life, sleep accounts for nearly one-third of the time. Its quality is closely related to human health, which shows how important sleep is to everyone. But contemporary people have become more and more difficult to sleep because of various personal and social factors. According to the annual sleep survey released by the National Sleep Foundation (NSF), 60% of adults have sleep problems for several nights in a week. However, different people, the cause of insomnia is not the same. Our team decided to analyze the causes of insomnia through their daytime activities, rather than analyzing the various physical data after they fell asleep. Identify this incentive and help to solve it with expert advice.
 
-![](https://imgur.com/gwM3aSt)
+// ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
+![](https://github.com/HY-Jia/DECO7350-Lemon/blob/master/fig1.png)
+![](https://github.com/HY-Jia/DECO7350-Lemon/blob/master/fig2.png)
+![](https://github.com/HY-Jia/DECO7350-Lemon/blob/master/fig3.png)
 
 The project aims to find out how to use technology products to help people improve their sleep quality. Further, how to use technology products as a link to consultants and people with insomnia, so that they can have effective communication. Many people have sleep problems, but they don't understand what is causing their sleep quality to be affected. Of course, the reasons are diverse. So our concept of this technology product is to record people's behavior for a day, it can be through the wearable device to detect the amount of exercise, heart rate, etc. and then upload data to the APP. It can also be that people take the initiative to record their own diet and work. The system will score your day's behavior, the higher the score, the more likely you are to get a good quality sleep. A low score will also be wired to help you analyze your "bad behavior" and provide suggestions for you to change it.
 
