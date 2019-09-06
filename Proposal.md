@@ -146,7 +146,7 @@ In this course, I hope to improve the ability to design objects and connect tech
 
 
 # SCORE Analysis
-STRENGTHS:
+### STRENGTHS:
 
 + Skills & Knowledge:
 
@@ -160,7 +160,7 @@ Team Lemon is a high-morale team. Specifically, each team member collaborates wi
 
 First, our project focuses on the insomnia of university students. In this case, our target group is very closed to our life and it is easy for us exploring and understanding deep reasons why they have insomnia. Second, every university student under much pressure, including assignments, exams, graduation and looking for a job. This situation is more likely to cause insomnia. Third, according to UQ fast facts, The University of Queensland currently has 53,696 students, which provides the probability for us collecting a huge amount of data and ensure the accuracy of our survey. Forth, as one of the most serious problems, insomnia can lead to a series of ripple effects. Insomnia not only causes many physiological diseases, such as diabetes, heart disease, and cancer but also has negative effects on further work and study.  Meanwhile, their emotion is easier to be angry and worried. Based on these problems, we decided to make a survey for our large target group based on their insomnia and provide statistical analysis. The project will contain a product as well. It is to support uses in analyzing and reducing insomnia. For achieving the “social” objective, our product is able to share information and communication between insomniacs.
 
-CHALLENGES
+### CHALLENGES
 
 + Team challenges:
 
@@ -172,7 +172,7 @@ Insomnia can be caused by many potential reasons. Some insomniacs owing to high 
 
 Considering our target group, students might within different sex, different study programs, different degrees, different faculties, even different living areas. All these objective factors might have potential effects on our survey results. However, we have no exact evidence that how important these factors are, and we have no specific and quantitative methods for measuring these factors.
 
-OPTIONS:
+### OPTIONS:
 
 Considering both our team strengths and challenges, the following options can support us in avoiding risks and gaining more opportunities.
 
@@ -188,7 +188,7 @@ We understand each team member have many workloads. Thus, it is necessary for us
 
 Insomnia is a wide scope problem. We have to focus on a particular aspect of further design. It provides an opportunity for us learning how to eliminate noisy data, how to control different variates. These considerations and design can provide more well-directed product.
 
-RESPONSE:
+### RESPONSE:
 
 During the initial discussion and presentation, we received a lot of positive and constructive suggestions. Lorna suggested to us that we should focus on the impacts of behaviors which are before sleeping. This suggestion helped us recognize that we should increase the consideration of behaviours while avoiding the consideration of pathological reasons or other deeper reasons. Seb provided us a design guideline for our project. Specifically, it is better for us thinking of the project objectives first, and then decide what techniques are most suitable for the project. According to the evaluation by Gladys, we should discuss and explore how to associate stress and daily life with sleep quality.
 
