@@ -149,12 +149,15 @@ In this course, I hope to improve the ability to design objects and connect tech
 STRENGTHS:
 
 + Skills & Knowledge:
+
 Our group contains team members who are from different Master programs. Because of that, we can apply a variety of knowledge and skills to support our project more impeccable. For example, Guangyao Li’s interest focuses on different binary algorithms, filtering algorithms and deep learning. In addition, Huiyu Jia has much experience in group organization and brainstorming. Furthermore, Yuchen Ye not only enrolled in several different prototyping courses but also familiar with Unity, Visual Studio and much other software. At last, Yawen Deng recognized that every design should be based on user-centered. Based on these experiences, she is professional in product design and graphic design.
 
 + Attitude:
+
 Team Lemon is a high-morale team. Specifically, each team member collaborates with each other to keep our project on track. In addition, every team member works together and tries to provide more novel design ideas. In other words, we force our team as a positive team and with a high passion for our project. Under these attitudes, we trust we can obtain more creativity and diversity. 
 
 + Project Concept:
+
 First, our project focuses on the insomnia of university students. In this case, our target group is very closed to our life and it is easy for us exploring and understanding deep reasons why they have insomnia. Second, every university student under much pressure, including assignments, exams, graduation and looking for a job. This situation is more likely to cause insomnia. Third, according to UQ fast facts, The University of Queensland currently has 53,696 students, which provides the probability for us collecting a huge amount of data and ensure the accuracy of our survey. Forth, as one of the most serious problems, insomnia can lead to a series of ripple effects. Insomnia not only causes many physiological diseases, such as diabetes, heart disease, and cancer but also has negative effects on further work and study.  Meanwhile, their emotion is easier to be angry and worried. Based on these problems, we decided to make a survey for our large target group based on their insomnia and provide statistical analysis. The project will contain a product as well. It is to support uses in analyzing and reducing insomnia. For achieving the “social” objective, our product is able to share information and communication between insomniacs.
 
 CHALLENGES
