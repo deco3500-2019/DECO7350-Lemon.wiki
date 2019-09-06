@@ -65,15 +65,15 @@ Learning through this semester project, my aspirations are team members can lear
 
 Strength: 
 
-1. Familiar with prototyping tools, such as XD, Axure, could produce a functional and interactive prototype
+* Familiar with prototyping tools, such as XD, Axure, could produce a functional and interactive prototype
 
-2. A clear design logic from a holistic perspective
+* A clear design logic from a holistic perspective
 
-3. A pragmatist, consider product’s functions and technical implementation
+* A pragmatist, consider product’s functions and technical implementation
 
-4. Foundations of coding, including C, Python, Java, Unity, basic frontend technologies experience
+* Foundations of coding, including C, Python, Java, Unity, basic frontend technologies experience
 
-5. Have experience of AR (Augmented Reality)
+* Have experience of AR (Augmented Reality)
 
 I like exploring new technologies and apply them when designing products. I think a professional designer needs to consider the technical feasibility and have the empathy to the coders' cause designer cannot be an idealist. I will be responsible for my project and contribute my best, although I know I cannot force others to follow my criteria and standard. My communication ability is fine, I think we could learn a lot through conversations with others having different backgrounds, and each product’s evaluation/iteration procedures are more important than offerings themselves.   
 
@@ -89,35 +89,35 @@ My expects of this course is to deliver a functional minimum viable product, des
 
 Strength：
 
-1. Expertise in various object-oriented programming languages, also involving SQL and PHP.
-2. Understand a variety of binary classification algorithms and filtering algorithms. These algorithms are helpful for developing our projects and achieving our desired functionalities.
-3. Have learned much design experience. Meanwhile, I understand we should design user-centered products. 
-4. Understand how to provide more humanized products and help users interact with our product more efficiently. 
-5. Understand the survey process, product design, and prototype progress.
-6. Positive attitude, highly motivated
-7. English/write with high proficiency
+* Expertise in various object-oriented programming languages, also involving SQL and PHP.
+* Understand a variety of binary classification algorithms and filtering algorithms. These algorithms are helpful for developing our projects and achieving our desired functionalities.
+* Have learned much design experience. Meanwhile, I understand we should design user-centered products. 
+* Understand how to provide more humanized products and help users interact with our product more efficiently. 
+*  Understand the survey process, product design, and prototype progress.
+* Positive attitude, highly motivated
+* English/write with high proficiency
 
 Weakness：
 
-1. UNITY
+* UNITY
 
 Currently, I am not very familiar with UNITY. This project provides me with an opportunity for using UNITY to achieve our project aim.
 
-2. Huge stress
+* Huge stress
 
 As the last semester students, I not only have many assignments and Thesis projects but also am required to find a new supervisor for further studying. The huge amount of missions leads a lot of stress
 
-3. Living area
+* Living area
 
 Our four team members living in different areas in Brisbane. Each team member has different course time and personal assignments. It is challenging for me having enough discussion time me our team members.
 
 Hope to achieve：
 
-1. Insomnia-related knowledge and appropriate solution
+* Insomnia-related knowledge and appropriate solution
 
 Our team has a novel project topic, which is to focus on the insomnia of current university students. Although insomnia can be caused by many reasons, high stress should be one of the most important reasons. Thus, this topic is very close to our life and very attractive.
 
-2. Graph design and UNITY 
+* Graph design and UNITY 
 
 As one of the crucial tools, UNITY plays a very important role in the design field. Thus, this is a chance for me learning and understanding how to use UNITY. In addition, there is much other development software which is helpful for our project. These aspects can also support me in improving my skills
 
