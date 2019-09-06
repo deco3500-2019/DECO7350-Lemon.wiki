@@ -1,9 +1,6 @@
 # Introduction
 Sleep is a physiological phenomenon that is indispensable to human beings. In a person's life, sleep accounts for nearly one-third of the time. Its quality is closely related to human health, which shows how important sleep is to everyone. But contemporary people have become more and more difficult to sleep because of various personal and social factors. According to the annual sleep survey released by the National Sleep Foundation (NSF), 60% of adults have sleep problems for several nights in a week. However, different people, the cause of insomnia is not the same. Our team decided to analyze the causes of insomnia through their daytime activities, rather than analyzing the various physical data after they fell asleep. Identify this incentive and help to solve it with expert advice.
 
-
-
-
 The project aims to find out how to use technology products to help people improve their sleep quality. Further, how to use technology products as a link to consultants and people with insomnia, so that they can have effective communication. Many people have sleep problems, but they don't understand what is causing their sleep quality to be affected. Of course, the reasons are diverse. So our concept of this technology product is to record people's behavior for a day, it can be through the wearable device to detect the amount of exercise, heart rate, etc. and then upload data to the APP. It can also be that people take the initiative to record their own diet and work. The system will score your day's behavior, the higher the score, the more likely you are to get a good quality sleep. A low score will also be wired to help you analyze your "bad behavior" and provide suggestions for you to change it.
 
 In order to investigate and research this project in-depth, we will collect a large amount of literature and find a target user with insomnia to conduct a series of follow-up investigations, from the previous interview to the later prototype test. We should get a lot of useful data. After this semester's exploration of this project, we not only have a good design concept for the final product but also can really help our target group to explore the cause of the problem and seek solutions.
@@ -114,12 +111,14 @@ As the last semester students, I not only have many assignments and Thesis proje
 
 Our four team members living in different areas in Brisbane. Each team member has different course time and personal assignments. It is challenging for me having enough discussion time me our team members.
 
-Hope to achieve
+Hope to achieve：
 
 1. Insomnia-related knowledge and appropriate solution
+
 Our team has a novel project topic, which is to focus on the insomnia of current university students. Although insomnia can be caused by many reasons, high stress should be one of the most important reasons. Thus, this topic is very close to our life and very attractive.
 
 2. Graph design and UNITY 
+
 As one of the crucial tools, UNITY plays a very important role in the design field. Thus, this is a chance for me learning and understanding how to use UNITY. In addition, there is much other development software which is helpful for our project. These aspects can also support me in improving my skills
 
 ## Yawen Deng
@@ -156,27 +155,35 @@ Team Lemon is a high-morale team. Specifically, each team member collaborates wi
 First, our project focuses on the insomnia of university students. In this case, our target group is very closed to our life and it is easy for us exploring and understanding deep reasons why they have insomnia. Second, every university student under much pressure, including assignments, exams, graduation and looking for a job. This situation is more likely to cause insomnia. Third, according to UQ fast facts, The University of Queensland currently has 53,696 students, which provides the probability for us collecting a huge amount of data and ensure the accuracy of our survey. Forth, as one of the most serious problems, insomnia can lead to a series of ripple effects. Insomnia not only causes many physiological diseases, such as diabetes, heart disease, and cancer but also has negative effects on further work and study.  Meanwhile, their emotion is easier to be angry and worried. Based on these problems, we decided to make a survey for our large target group based on their insomnia and provide statistical analysis. The project will contain a product as well. It is to support uses in analyzing and reducing insomnia. For achieving the “social” objective, our product is able to share information and communication between insomniacs.
 
 CHALLENGES
+
 + Team challenges:
+
 Different team members are from different Master programs, even the same program team members might have different courses. In addition, one of our team members has a part-time job on weekends. It is challenging for us to have a meeting since we live in different areas in Brisbane. The overlap course time limits us has enough meeting duration. 
 
 + Project challenges:
+
 Insomnia can be caused by many potential reasons. Some insomniacs owing to high pressure or poor sleep habits, while some others because of pathological reasons. Sometimes it is an even collaborative reason. However, not all target students understand the exact reasons why he/she has insomnia.
 
 Considering our target group, students might within different sex, different study programs, different degrees, different faculties, even different living areas. All these objective factors might have potential effects on our survey results. However, we have no exact evidence that how important these factors are, and we have no specific and quantitative methods for measuring these factors.
 
 OPTIONS:
+
 Considering both our team strengths and challenges, the following options can support us in avoiding risks and gaining more opportunities.
 
 Skills and knowledge options:
+
 Each team member has their own strengths. However, each team member doesn’t have too much understanding of other’s knowledge. This is an opportunity for team members learning from each other.
 
 + Team options:
+
 We understand each team member have many workloads. Thus, it is necessary for us to keep communication and allocating time appropriately. In this case, it is an opportunity for us to learn how to assign time resources and how to cooperate with team members.
 
 + Project options:
+
 Insomnia is a wide scope problem. We have to focus on a particular aspect of further design. It provides an opportunity for us learning how to eliminate noisy data, how to control different variates. These considerations and design can provide more well-directed product.
 
 RESPONSE:
+
 During the initial discussion and presentation, we received a lot of positive and constructive suggestions. Lorna suggested to us that we should focus on the impacts of behaviors which are before sleeping. This suggestion helped us recognize that we should increase the consideration of behaviours while avoiding the consideration of pathological reasons or other deeper reasons. Seb provided us a design guideline for our project. Specifically, it is better for us thinking of the project objectives first, and then decide what techniques are most suitable for the project. According to the evaluation by Gladys, we should discuss and explore how to associate stress and daily life with sleep quality.
 
 # Reference
