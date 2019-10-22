@@ -1,1 +1,0 @@
-[Research Results & Initial concept](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Research-Results-&-Initial-concept)
