@@ -11,3 +11,5 @@
 [6.First mobile app prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/First-mobile-app-prototype-&Evaluation)
 
 [7.Final mobile app prototype](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Final-mobile-app-prototype)
+
+[8.Showcase](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Showcase)
