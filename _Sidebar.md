@@ -5,3 +5,5 @@
 [3.Stand up1](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-1)
 
 [4.Initial prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Initial-prototype-&-Evaluation)
+
+[5.Stand up 2](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-2)
