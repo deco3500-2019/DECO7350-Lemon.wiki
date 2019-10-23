@@ -1,4 +1,6 @@
 ## Conference poster & Promotional Material
+Prototype Process Video URL:
+https://www.youtube.com/watch?v=GAI7utEMuQU
 ## Prototype
 ### Final Simulated Prototype URL:
 https://org.modao.cc/app/54ujfks76uk239bk9p1oc63lmwutx
