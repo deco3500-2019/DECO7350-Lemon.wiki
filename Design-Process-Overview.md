@@ -12,11 +12,15 @@ https://org.modao.cc/app/54ujfks76uk239bk9p1oc63lmwutx
 7. Enter the Forum page through the bottom navigation bar
 
 ## Summary
-## Process
+## Design Process
 
 ### Prototype I
 
 ### Prototype II
 
 ### Prototype III
+The third prototype
+
 ## Team
+
+### Jia Huiyu
