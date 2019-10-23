@@ -23,6 +23,8 @@ In recent years, sleep problems such as insomnia and poor sleep quality have pla
 Our original concept was to combine the wearable device with the mobile app. The system will assign some tasks to them. Then when they finish the task in the day, they can record on the watch, and then the mobile app has a list of tasks, the more you complete, the easier it is to have a good night's sleep.
 ![](https://imgur.com/8w4XS8y.png)
 ### Prototype I
+URL:https://free.modao.cc/app/ros1gawef3k1ei76bpore9xzje2u
+![](https://imgur.com/mR8Yhht.png)
 
 
 ### Prototype II
