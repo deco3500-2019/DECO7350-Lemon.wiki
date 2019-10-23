@@ -6,7 +6,7 @@
 
 [4.Initial prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Initial-prototype-&-Evaluation)
 
-[5.Stand up 2](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-2)
+[5.Stand up2](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-2)
 
 [6.First mobile app prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/First-mobile-app-prototype-&Evaluation)
 
