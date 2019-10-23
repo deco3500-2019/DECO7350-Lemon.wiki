@@ -1,10 +1,10 @@
 # Background Research
 [1.Background Research](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Background-research)
 [2.Research Results & Initial concept](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Research-Results-&-Initial-concept)
-[3.Stand up1](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-1)
+[3.Stand Up1](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-1)
 
 # Prototype One
-[1Initial prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Initial-prototype-&-Evaluation)
+[1.Initial prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Initial-prototype-&-Evaluation)
 [2.Stand up2](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-2)
 
 # Prototype Two
@@ -14,4 +14,4 @@
 [1.Final mobile app prototype](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Final-mobile-app-prototype)
 
 # Showcase
-[Showcase](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Showcase)
+[1.Showcase](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Showcase)
