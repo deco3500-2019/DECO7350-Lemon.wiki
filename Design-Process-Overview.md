@@ -19,7 +19,7 @@ https://org.modao.cc/app/54ujfks76uk239bk9p1oc63lmwutx
 ### Prototype II
 
 ### Prototype III
-The third prototype is designed by MockingBot, a powerful prototyping flatform. The 
+The third prototype is designed by MockingBot, a powerful prototyping flatform. Compared to the second prototype, there are a lot of changes have been made. 
 
 ## Team
 
