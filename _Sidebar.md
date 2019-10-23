@@ -2,8 +2,6 @@
 
 [2.Research Results & Initial concept](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Research-Results-&-Initial-concept)
 
-[2.1Interviews](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Research-Results-&-Initial-concept)
-
 [3.Stand up1](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Stand-up-1)
 
 [4.Initial prototype & Evaluation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Initial-prototype-&-Evaluation)
