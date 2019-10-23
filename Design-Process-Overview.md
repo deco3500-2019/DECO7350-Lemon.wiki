@@ -12,6 +12,10 @@ https://org.modao.cc/app/54ujfks76uk239bk9p1oc63lmwutx
 7. Enter the Forum page through the bottom navigation bar
 
 ## Summary
+In recent years, sleep problems such as insomnia and poor sleep quality have plagued many people. Good quality sleep is the guarantee of physical and mental health. Frequent staying up late or insomnia can lead to various problems in body function, such as decreased vision, neurasthenia, and unresponsiveness. Long-term lack of sleep will increase the risk of cardiovascular and cerebrovascular diseases. The risk of disease, depression, diabetes, damage to cognitive function, memory and the immune system. Many people know the harm caused by sleep problems, but it is still difficult to improve. The problem of insomnia is essentially a social problem. The factors affecting sleep are diverse. In addition to the environment after going to sleep, people's various behaviors during the day can actually affect the night's sleep, and these factors have great individualized differences. So our target audience is people who have sleep problems but don't know the factors and solutions. Our design is aimed to provide them with this information. We will not try to monitor the situation after people fall asleep, but analyze their behavior during the day. In short, our app allows users to take the initiative to record data that may affect the quality of sleep, such as coffee, nap, exercise, etc. These factors are based on the study of relevant data. Then use the user's long-term records to analyze what is the most influential factor and give them relevant advice. Of course, they can also ask for help or help others in the forum.
+![influence factor](https://imgur.com/P2RPF7q.png).
+
+
 ## Design Process
 
 ### Prototype I
