@@ -44,7 +44,7 @@ The third prototype is designed by MockingBot (https://mockingbot.com). Compared
 > Probably the mode of "yes or no" questions are not the best approach to record users' daily activities. We used this method at that time because we would like to collect data simple and concise for the following analysis procedure. And technically our analysis algorithm does not have to consider too many impact factors and their respective weights. However, it also restricts us to think more deeply about each factor.
 
 ### How to visualise users' logging data
-After calculating the sensitivity coefficients of each factor. We would like to visualise these values in the graph. For the sake of dynamically showing these data, we used Chart.js, a JavaScript library which could dynamically create HTML5 chart with local CSV files or web API. 
+After calculating the sensitivity coefficients of each factor. We would like to visualise these values in the graph. For the sake of dynamically showing these data, we used Chart.js, a JavaScript library which could dynamically create HTML5 chart with local CSV files or web API. We collected users' 5 days, 15 days, and 30 days of logging data to crafting the dynamic radar chart. We found that the circadian factor affects more while the other four factors didn't affect this user's sleep.
 
 ![](https://i.imgur.com/DPT3A2U.png)
 
