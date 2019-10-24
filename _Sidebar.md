@@ -1,6 +1,3 @@
-### Design Process Overview
-* [Design Process Overview](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Design-Process-Overview)
-
 ### Background Research
 * [Background Research](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Background-research)
 * [Research Results & Initial concept](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Research-Results-&-Initial-concept)
@@ -19,3 +16,6 @@
 
 ### Showcase
 * [Showcase](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Showcase)
+
+### Design Process Overview
+* [Design Process Overview](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Design-Process-Overview)
