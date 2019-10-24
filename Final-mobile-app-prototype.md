@@ -3,3 +3,5 @@ https://org.modao.cc/app/54ujfks76uk239bk9p1oc63lmwutx
 
 The third prototype is developed on the smartphone platform. We used MockingBot to develop this prototype cause its powerful features. The project designing in MockingBot can be outputted with a lot of file's formats, such as offline Web-based representation (HTML, CSS, and JavaScript), Android APK, etc.
 
+Compared to the last prototype designed with Adobe XD, this version is more in line with the 
+
