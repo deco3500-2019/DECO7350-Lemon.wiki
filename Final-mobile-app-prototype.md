@@ -5,5 +5,12 @@ The third prototype is developed on the smartphone platform. We used MockingBot 
 
 Compared to the last prototype designed with Adobe XD, this version is more in line with industry standards. Specifically, the UI components of each interface are organised more appropriate, the logo has been redesigned to better match and highlight the characteristics of our products.
 
+![](https://i.imgur.com/dHReu8Q.png)
 
+![](https://i.imgur.com/iwD8fN2.png)
 
+![](https://i.imgur.com/iFj0qxH.png)
+
+![](https://i.imgur.com/Wbm3Vpx.png)
+
+![](https://i.imgur.com/hC8ZIEm.png)
