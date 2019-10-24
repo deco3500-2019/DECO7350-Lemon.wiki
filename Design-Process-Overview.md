@@ -36,7 +36,7 @@ The third prototype is designed by MockingBot (https://mockingbot.com). Compared
  
 ![](https://i.imgur.com/QDytVBf.png)
 
-> The mode of "YES and NO" questions are not the best approach to record users' daily activities, we used this approach because the simpler the data we collect at this stage, technically our analysis does not have to consider too many impact factors and their respective weights. However, it also restricts us to think more deeply about each factor. 
+> The mode of "YES and NO" questions are not the best approach to record users' daily activities, we used this approach at that time because we would like to collect data simple and concise for the following analysis and technically our analysis algorithm does not have to consider too many impact factors and their respective weights. However, it also restricts us to think more deeply about each factor. 
 
 ## The Team
 
