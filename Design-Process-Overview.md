@@ -1,4 +1,6 @@
 ## Conference poster & Promotional Material
+poster
+![](https://imgur.com/qJiPmKU.png)
 Prototype Process Video URL:
 https://www.youtube.com/watch?v=GAI7utEMuQU
 ## Prototype
