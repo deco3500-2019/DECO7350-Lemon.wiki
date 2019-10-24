@@ -38,10 +38,11 @@ The third prototype is designed by MockingBot (https://mockingbot.com). Compared
 
 > Reflection: the mode of "YES and NO" questions are not the best approach to record users' daily activities, we used this approach because the simpler the data we collect at this stage, technically our analysis does not have to consider too many impact factors and their respective weights. However, it also restricts us to think more deeply about each factor. 
 
-## Future Iteration
-
 ## The Team
 
 ### Jia Huiyu
 
 ### Ye Yuchen
+* Background Research about how exercise affects people's sleep quality
+* Design the first Apple Watch prototype
+* Design the final mobile prototype
