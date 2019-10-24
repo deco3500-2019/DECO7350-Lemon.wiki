@@ -14,7 +14,7 @@
 
 ### Prototype Three
 * [Final mobile app prototype](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Final-mobile-app-prototype)
-
+* [Users' Daily Activities Data Visualizsation](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Users'-Daily-Activities-Data-Visualisation)
 ### Showcase
 * [Showcase](https://github.com/deco3500-2019/DECO7350-Lemon/wiki/Showcase)
 
