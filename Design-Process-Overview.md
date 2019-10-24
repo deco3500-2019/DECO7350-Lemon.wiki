@@ -44,6 +44,7 @@ The third prototype is designed by MockingBot (https://mockingbot.com). Compared
 
 ### How to visualise users' logging data
 
+![](https://i.imgur.com/DPT3A2U.png)
 
 ## The Team
 
