@@ -22,7 +22,7 @@ In recent years, sleep problems such as insomnia and poor sleep quality have pla
 Our original concept was to combine the wearable device with the mobile app. The system will assign some tasks to them. Then when they finish the task in the day, they can record on the watch, and then the mobile app has a list of tasks, the more you complete, the easier it is to have a good night's sleep.
 
 ### Social & Mobile Computing features
-Our project has both social and 
+Our project has both social and mobile features. In terms of the social aspect, we researched how modern lifestyle and technologies affect people's lives and cause the prevalence of sleep inability and even insomnia. We viewed a lot of research and conducted social probe experiments to find insights within people's daily life. 
 
 ![](https://imgur.com/8w4XS8y.png)
 ### Prototype I
