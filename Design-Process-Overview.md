@@ -19,6 +19,20 @@ https://org.modao.cc/app/54ujfks76uk239bk9p1oc63lmwutx
 In recent years, sleep problems such as insomnia and poor sleep quality have plagued many people. Good quality sleep is the guarantee of physical and mental health. Frequent staying up late or insomnia can lead to various problems in body function, such as decreased vision, neurasthenia, and unresponsiveness. Long-term lack of sleep will increase the risk of cardiovascular and cerebrovascular diseases. The risk of disease, depression, diabetes, damage to cognitive function, memory and the immune system. Many people know the harm caused by sleep problems, but it is still difficult to improve. The problem of insomnia is essentially a social problem. The factors affecting sleep are diverse. In addition to the environment after going to sleep, people's various behaviours during the day can actually affect the night's sleep, and these factors have great individualised differences. So our target audience is people who have sleep problems but don't know the factors and solutions. Our design is aimed to provide them with this information. We will not try to monitor the situation after people fall asleep, but analyse their behaviour during the day. In short, our app allows users to take the initiative to record data that may affect the quality of sleep, such as coffee, nap, exercise, etc. These factors are based on the study of relevant data. Then use the user's long-term records to analyse what is the most influential factor and give them relevant advice. Of course, they can also ask for help or help others in the forum.
 ![influence factor](https://imgur.com/P2RPF7q.png).
 
+## Problem space
+Sleep impact people’s physical and mental health in addition to affecting quality of life.  A low sleep quality will create some diseases for people, such as cardiovascular disease, dementia, and diabetes. [1] Some people have a poor sleep quality result in a lack of sleep. [2] A report display that adults should have sleep between 9 to 10 hours per day. [3] On the other hand, drinks which contain caffeine harm sleep quality. [4] People who do more exercise will easier to sleep than others. [5] Many people do not know the reason for poor sleep quality because of different factors affecting sleep quality.
+
+
+
+
+[1]Kang, J., Lee, J., Jang, J., Kim, Y. and Sunwoo, S. (2019). Factors Associated with Poor Sleep Quality in Primary Care.
+[2] Orzech KM, Salafsky DB, Hamilton LA. The state of sleep among college students at a Large Public University. Journal of American College Health. 2011;59(7):612–619.
+[3] Chen TY, Chou NS, Chang HA, Pan PY, Yeh YW, Yeh CB, Mao WC. Effects of a selective educational system on fatigue, sleep problems, daytime sleepiness and depression among senior high school adolescents in Taiwan. Neuropsychiatric Disease and Treatment. 2015;11:741–750.
+[4] Shcao MF, Chou YC, Yeh MY, Tzeng WC. Sleep quality and quality of life in female shift working nurses. Journal Advanced Nursing. 2010;66(7):1565–1572. 
+D. YILMAZ, Y. (2019). Research on Sleep Quality and the Factors Affecting the Sleep Quality of the Nursing Students. [online] PubMed Central (PMC). Available at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6286721/ [Accessed 24 Oct. 2019].
+
+
+
 ## Design Process
 
 ### Social & Mobile Computing features
