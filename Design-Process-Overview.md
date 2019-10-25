@@ -52,10 +52,9 @@ The third prototype is designed by MockingBot (https://mockingbot.com). Compared
 > Probably the mode of "yes or no" questions are not the best approach to record users' daily activities. We used this method at that time because we would like to collect data simple and concise for the following analysis procedure. And technically our analysis algorithm does not have to consider too many impact factors and their respective weights. However, it also restricts us to think more deeply about each factor.
 
 ### How to simulate data analysis
-![](https://imgur.com/FGYpaEo.png)
-![](https://imgur.com/kkAElDP.png)
-![](https://imgur.com/HB0ltKg.png)
-![](https://imgur.com/Nmx2xjB.png)
+![](https://imgur.com/zm92ryW.png)
+![](https://imgur.com/EV2WSwu.png)
+
 
 
 
