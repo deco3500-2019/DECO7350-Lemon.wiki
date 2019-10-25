@@ -33,5 +33,21 @@ Testers will ask users to complete tasks which are related the function of the a
 * Task 4: View your profile
 # 6. Testing
 ![](https://imgur.com/bVIHy47.png)
+## Interview Questions
+1. Can you describe what this APP is about?
+
+2. Do you think it helps you?
+
+3. Do you have any doubts?
+
+4. Is the factor listed above affecting the quality of your sleep?
+
+5. Do you think this analytical data is accurate?
+
+7. Will you share your privacy in the forum?
+
+8. Will you download this APP in the app store?
+
+9. Would you recommend your friend to use it?
 
 # 7. Result
