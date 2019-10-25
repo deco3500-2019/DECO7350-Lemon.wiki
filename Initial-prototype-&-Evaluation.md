@@ -3,4 +3,21 @@ URL:https://free.modao.cc/app/ros1gawef3k1ei76bpore9xzje2u
 ![](https://imgur.com/mR8Yhht.png)
 
 ## Evaluation
-For the first 
+
+## Testing Plan for Prototype one 
+
+# 1.Goals
+
+The functions will be tested as follow
+* User satisfaction with the function and usage.
+* The ease of tasks(adding sleep time, adding wake up time, adding the amount of drinks, adding exercise time and checking
+analysis.)
+* The organization of content.
+
+# 2. Preparation
+1. Site: library/classroom
+1. participation:3-5 people 
+1. Materials:
+* A laptop and questionnaire
+* A pen and a notebook for note some feedback
+1. Every team member as tester to test users one to one
