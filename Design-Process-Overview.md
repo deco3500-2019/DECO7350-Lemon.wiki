@@ -67,8 +67,18 @@ After calculating the sensitivity coefficients of each factor. We would like to 
 ## The Team
 
 ### Jia Huiyu
-
+* Organize group meetings and arrange the division of labor
+* Sketching the original concept
+* Proposed design element
+* Design the first mobile prototype
 ### Ye Yuchen
 * Background Research about how exercise affects people's sleep quality
 * Design the first Apple Watch prototype
 * Design the final mobile prototype
+### Deng Yawen
+* Background Research
+* Design poster
+* Organize user testing
+### Li Guangyao
+* Background Research
+* Code for analysis functions
