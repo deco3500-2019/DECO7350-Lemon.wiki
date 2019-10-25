@@ -2,7 +2,6 @@
 
 In the previous research shows that many factors influence a sleep quality.  Caffeine and alcohol will stimulate people’s brain and people who excessive intake caffeine will result in a poor sleep quality. On the other hand, a regular sleep habit is important for people, people who lack sleep will feel fatigue. In addition, exercise is also essential for people. Exercise can improve people have a good sleep quality.
 
-***
 In our design, we will focus on sleep time, drinks, exercise to design our product.
 
 
