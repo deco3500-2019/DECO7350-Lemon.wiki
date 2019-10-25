@@ -30,4 +30,5 @@ Testers will ask users to complete tasks which are related the function of the a
 * Task 3: Choosing Yoga from exercise and go back to the home page.
 * Task  4: Touching an icon of Analysis to create your daily data and go back to home page.
 
-6. Testing
+# 6. Testing
+# 7. Result
