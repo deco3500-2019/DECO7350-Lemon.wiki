@@ -27,11 +27,11 @@ Tester will give a brief description of the application and tell users to comple
 Testers will ask users to complete tasks which are related the function of the application. Instruction for participants is as follow.
 
 # 5.Tasks
-* Task 1: Setting a time when you get up from lifestyle.
-* Task 2: Finding coffee in drinks and go back to main menu.
-* Task 3: Choosing Yoga from exercise and go back to the home page.
-* Task  4: Touching an icon of Analysis to create your daily data and go back to home page.
-
+* Task 1: Record your data
+* Task 2: View your analytics data
+* Task 3: Open the fitness forum
+* Task 4: View your profile
 # 6. Testing
+![](https://imgur.com/bVIHy47.png)
 
 # 7. Result
