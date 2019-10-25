@@ -13,6 +13,11 @@ The goals of second testing which is different from the first testing. Our team 
 # 2.Preparation
 1. Site: classroom
 1. participation:3-5 people 
-1. For our first prototype, our team used interview to get feedback from users.
+1. Materials:
+* A laptop and a tasks paper
+* A pen, a notebook and a timer
+1. Every team member as tester to test users one to one
 
+# 3. Instruction
+The tester
 
