@@ -3,3 +3,16 @@ Our first mobile app is to summarize some factors that may affect people's sleep
 ![](https://imgur.com/SC9SKHp.png)
 ![](https://imgur.com/liHou97.png)
 
+## Evaluation
+
+## Testing Plan for Prototype Two 
+
+# 1.Goals
+The goals of second testing which is different from the first testing. Our team change the idea from the apple watch to an mobile APP in order to easier check data for users. In this testing, the interaction of features becomes more important. 
+
+# 2.Preparation
+1. Site: classroom
+1. participation:3-5 people 
+1. For our first prototype, our team used interview to get feedback from users.
+
+
