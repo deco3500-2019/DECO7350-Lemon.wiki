@@ -18,7 +18,7 @@ Tracking time in seconds and Record of error will be use in this testing.
 1. Materials:
 * A laptop and a tasks paper
 * A pen, a notebook and a timer
-1. Every team member as tester to test users one to one
+4. Every team member as tester to test users one to one
 
 # 3. Instruction
 Tester will give a brief description of the application and tell users to complete tasks. Afterwards, participation will use this mobile app to complete these tasks. Testers will record the number of times the testers has made an error and the time of completion. 
