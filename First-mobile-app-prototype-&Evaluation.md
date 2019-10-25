@@ -7,7 +7,7 @@ Our first mobile app is to summarize some factors that may affect people's sleep
 
 ## Testing Plan for Prototype one 
 
-###1.Goals
+# 1.Goals
 
 The functions will be tested as follow
 1. User satisfaction with the function and usage.
@@ -15,7 +15,7 @@ The functions will be tested as follow
 analysis.)
  3.The organization of content.
 
-###2. Preparation
+#2. Preparation
 1. 1.Site: library/classroom
 1. 2.participation:3-5 people 
 1. For our first prototype, our team used interview to get feedback from users.
