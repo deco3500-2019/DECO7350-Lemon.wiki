@@ -9,6 +9,12 @@
 ## Requirements for design opportunity
 Based on the above findings, we decided that our design only allows users to record daily behavioral that have a significant impact on sleep quality, and removes mental health，because it has no individual differences.
 
+## Next Step
+* Creat first prototype 
+* user testing
+* Analysis testing results
+* Recap
+
 ### Main interview questions
 * Do you think you have a high sleep quality every day?
 * When do you wake up every day?
