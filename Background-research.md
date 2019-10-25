@@ -3,6 +3,7 @@ Nowadays, sleep quality has been found that it is associated with people’s phy
 Under above consideration, we noticed that smart watch plays an important role in sleep quality in people’s daily life. For instance, O. Ogbanufe at al. (2018) proposed their research contribution on how smart watch support user in recording sleep information. Their research contribution about the interactions between smart watch features and user perceptions. For example, as one type wearable device, they thought that smart watch has advantage on the ‘distance’ to users than other devices. This advantage support smart watch in detecting people’s information, including sleep quality, blood pressure and heart rate [6].
 
 In addition, the interaction between smart watch and users are a crucial problem. It is not only associated with user experience, but also connected to how to provide more appropriate and ration services. In this case, some scholars suggested their achievements on how to perform better communication between smart watches and users. K. J. Kim thought that the shape and size of smart watch have deep impact on communication. He thought that larger screen has positive influence on hedonic. Square screen often more popular than round screen [7].
+
 [1]Kang, J., Lee, J., Jang, J., Kim, Y. and Sunwoo, S. (2019). Factors Associated with Poor Sleep Quality in Primary Care. 
 
 [2] Orzech KM, Salafsky DB, Hamilton LA. The state of sleep among college students at a Large Public University. Journal of American College Health. 2011;59(7):612–619.
