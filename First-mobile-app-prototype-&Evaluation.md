@@ -51,3 +51,4 @@ Testers will ask users to complete tasks which are related the function of the a
 9. Would you recommend your friend to use it?
 
 # 7. Analysis result
+Compared to the previous test process, the user is more aware of what our app is about in this test, and generally can complete the task smoothly. And they also think that some of the factors we set can affect their sleep, but they seem to have doubts about the final analysis because they feel that the design of the page makes people feel that the data is not credible. We didn't add data sharing to this prototype because we are not sure if users are willing to share their privacy. But a user suggested to us that if you mind privacy, you can set yourself to be anonymous. In addition, some users think that our interface design is too cartoon and looks unprofessional. In the next prototype, we will improve based on these feedbacks.
