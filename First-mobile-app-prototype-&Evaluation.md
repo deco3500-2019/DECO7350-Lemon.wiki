@@ -12,10 +12,10 @@ Our first mobile app is to summarize some factors that may affect people's sleep
 The functions will be tested as follow
 * User satisfaction with the function and usage.
 * The ease of tasks(adding sleep time, adding wake up time, adding the amount of drinks, adding exercise time and checking
-* analysis.)
+analysis.)
 * The organization of content.
 
 # 2. Preparation
-1. 1.Site: library/classroom
-1. 2.participation:3-5 people 
+1. Site: library/classroom
+1. participation:3-5 people 
 1. For our first prototype, our team used interview to get feedback from users.
