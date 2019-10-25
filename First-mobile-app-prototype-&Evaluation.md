@@ -32,7 +32,7 @@ Testers will ask users to complete tasks which are related the function of the a
 * Task 3: Open the fitness forum
 * Task 4: View your profile
 # 6. Testing
-![](https://imgur.com/v0OIsoT.png)
+![](https://imgur.com/0jFxI3L.png)
 ## Interview Questions
 1. Can you describe what this APP is about?
 
