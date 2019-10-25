@@ -6,14 +6,14 @@ Our first mobile app is to summarize some factors that may affect people's sleep
 ## Evaluation
 
 ## Testing Plan for Prototype one 
-***
+
 # ##1.Goals
-***
+
 The functions will be tested as follow
-1. 1.User satisfaction with the function and usage.
-1. 2.The ease of tasks(adding sleep time, adding wake up time, adding the amount of drinks, adding exercise time and checking
-1. analysis.)
-1. 3.The organization of content.
+1. User satisfaction with the function and usage.
+2.The ease of tasks(adding sleep time, adding wake up time, adding the amount of drinks, adding exercise time and checking
+analysis.)
+ 3.The organization of content.
 
 # ###2. Preparation
 1. 1.Site: library/classroom
