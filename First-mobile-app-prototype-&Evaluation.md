@@ -33,6 +33,5 @@ Testers will ask users to complete tasks which are related the function of the a
 * Task  4: Touching an icon of Analysis to create your daily data and go back to home page.
 
 # 6. Testing
-![](https://imgur.com/ZQeUc6k.png)
-![](https://imgur.com/K5jaZqb.png)
+
 # 7. Result
