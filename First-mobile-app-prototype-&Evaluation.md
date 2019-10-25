@@ -13,9 +13,9 @@ mobile APP in order to easier check data for users. In this testing, the interac
 Tracking time in seconds and Record of error will be use in this testing.
 
 # 2.Preparation
-1. Site: classroom
-1. participation:3-5 people 
-1. Materials:
+1. 1. Site: classroom
+1. 1. participation:3-5 people 
+1. 1. Materials:
 * A laptop and a tasks paper
 * A pen, a notebook and a timer
 1. Every team member as tester to test users one to one
