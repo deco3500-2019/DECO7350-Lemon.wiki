@@ -20,3 +20,6 @@ The goals of second testing which is different from the first testing. Our team 
 
 # 3. Instruction
 Tester will give a brief description of the application and tell users to complete tasks. Afterwards, participation will use this mobile app to complete these tasks and testers note participants feedback.
+
+# 4.Instructions
+Testers will ask users to complete tasks which are related the function of the application. Instruction for participants is as follow.
