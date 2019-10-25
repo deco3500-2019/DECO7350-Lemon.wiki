@@ -1,4 +1,13 @@
-For week 9, we expect that you can describe findings from initial user research (interviews, observations, cultural probes); that you can describe a clear set of experience requirements for your design opportunity; and that you have generated some designs for your domain. Where this work has not been done, you should identify the reasons why.
+## Before Stand-up
+* Background research
+* User research interview
+* Culture probe
+
+## Finds from research
+* We mainly investigated the daily activities of users and the quality of their sleep, aiming to find some factors that can affect the user's sleep. We found some commonalities of interviewers, such as sleep rhythm, diet, exercise. However, some users are different. Some people will sleep well after drinking coffee, and some people will not sleep well after exercise. In short, because of individual differentiation, the behavioral factors that affect people's sleep are different. But the results of the research show that everyone seems to think that stress can lead to poor sleep quality, which is a factor that has not found an exception so far.
+
+## Requirements for design opportunity
+Based on the above findings, we decided that our design only allows users to record daily behavioral that have a significant impact on sleep quality, and removes mental health，because it has no individual differences.
 
 ### Main interview questions
 * Do you think you have a high sleep quality every day?
