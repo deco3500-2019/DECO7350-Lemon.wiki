@@ -8,7 +8,9 @@ Our first mobile app is to summarize some factors that may affect people's sleep
 ## Testing Plan for Prototype Two 
 
 # 1.Goals
-The goals of second testing which is different from the first testing. Our team change the idea from the apple watch to an mobile APP in order to easier check data for users. In this testing, the interaction of features becomes more important. Tracking time in seconds and Record of error will be use in this testing.
+The goals of second testing which is different from the first testing. Our team change the idea from the apple watch to an
+mobile APP in order to easier check data for users. In this testing, the interaction of features becomes more important.
+Tracking time in seconds and Record of error will be use in this testing.
 
 # 2.Preparation
 1. Site: classroom
