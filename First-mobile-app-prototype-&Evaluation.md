@@ -19,5 +19,4 @@ The goals of second testing which is different from the first testing. Our team 
 1. Every team member as tester to test users one to one
 
 # 3. Instruction
-The tester
-
+Tester will give a brief description of the application and tell users to complete tasks. Afterwards, participation will use this mobile app to complete these tasks and testers note participants feedback.
