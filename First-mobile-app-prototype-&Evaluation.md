@@ -50,4 +50,4 @@ Testers will ask users to complete tasks which are related the function of the a
 
 9. Would you recommend your friend to use it?
 
-# 7. Result& Analysis
+# 7. Analysis result
