@@ -23,7 +23,7 @@ analysis.)
 4. Every team member as tester to test users one to one
 
 # 3.Instruction
-Tester will give a brief description of the application and tell users to complete tasks. Afterwards, participation will be asked questions from interview. Testers note participants feedback.
+We first introduce the concept of our products to users and then let them try to operate our prototypes. After a simple operation, we will ask them some questions and get their feedback.
 
 # 4.Testing
 ## Interview questions
