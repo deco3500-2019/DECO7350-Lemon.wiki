@@ -21,3 +21,7 @@ analysis.)
 * A laptop and questionnaire
 * A pen and a notebook for note some feedback
 1. Every team member as tester to test users one to one
+
+# 3.Instruction
+Tester will give a brief description of the application and tell users to complete tasks, after that participation will be 
+asked questions from questionnaire. Testers note participants feedback.
