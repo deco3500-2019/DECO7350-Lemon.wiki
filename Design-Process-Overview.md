@@ -51,7 +51,10 @@ The third prototype is designed by MockingBot (https://mockingbot.com). Compared
 > Probably the mode of "yes or no" questions are not the best approach to record users' daily activities. We used this method at that time because we would like to collect data simple and concise for the following analysis procedure. And technically our analysis algorithm does not have to consider too many impact factors and their respective weights. However, it also restricts us to think more deeply about each factor.
 
 ### How to simulate data analysis
-Briefly, our method is to record the presence of several different activities that might be associated with user sleep quality. Based on other scholars’ contributions, we finally choose five activities, they are caffeine-related drink, alcohol, nap and sleep routine, and big meal respectively. The reason we choose these five external factors because we gathered a statistic to them and found that these five activities are regarded as the most important factors. Further investigation and interviews were based on these activities.
+![](https://imgur.com/FGYpaEo.png)
+![](https://imgur.com/kkAElDP.png)
+![](https://imgur.com/HB0ltKg.png)
+![](https://imgur.com/Nmx2xjB.png)
 
 
 
