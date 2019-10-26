@@ -35,5 +35,6 @@ We first introduce the concept of our products to users and then let them try to
 
 # 5. Analysis Result
 
-For this interview, many people give our feedback that the user interface should be improved in our product. Many people confuse the data analysis function. The layout is not reasonable for format, people will confuse the purpose of using the app. The interaction between people and product which attract people to use. However, this product can analysis related sleep data to give people’s feedback. People think they will improve their quality by this product. 
+In this interview, many people have reported back to us that the user interface should be improved in our products. Many people confuse the data analysis function. The layout is unreasonable for the format. People will confuse the purpose of using the application, so it is proposed to add the APP introduction interface. There are also some interface designs that need to be improved, such as consistency and some icon design. The interaction between people and products has attracted people's use. However, some users think that the analysis data is unreliable, and the factors that need to be recorded by them do not affect them.
+
 In the next prototype, our team will improve the product by these feedback.
